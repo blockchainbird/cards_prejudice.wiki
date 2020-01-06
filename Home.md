@@ -2,7 +2,9 @@ Welcome to the cards_prejudice wiki!
 
 
 ### Category filter
-They are filterable per category https://blockchainbird.com/t/btc/ you found the button bar at the top, I guess. "All" deselects the category option. The chosen category is in the URL and can also be used to send a subset of cards to a target.
+They are filterable per category on the overview page https://blockchainbird.com/t/btc/ 
+
+The button bar at the top: "All" deselects the category option. The other buttons: The chosen category is in the URL and can also be used to send a subset of cards to a target. A card has been attached to only one category.
 
 ### Search option full text
 The search option searches the chosen category or 'All' with a full text search and returns a list of matching clickable cards
