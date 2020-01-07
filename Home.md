@@ -1,5 +1,8 @@
 Welcome to the cards_prejudice wiki!
 
+## How to use
+How to use the cards to counter Prejudice
+Go to https://blockchainbird.com/t/btc/, find the right card or (whole category of cards), copy URL, paste URL in tweet-response.
 
 ### Category filter
 They are filterable per category on the overview page https://blockchainbird.com/t/btc/ 
