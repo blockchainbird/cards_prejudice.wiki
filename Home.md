@@ -3,11 +3,14 @@ Open source, public, free, no hidden agendas,
 
 ## Why a card game
 Because we want to neutralise the misconceptions about bitcoin as smoothly as possible with the least effort needed by:
-2. providing response, information and education in distinct fashions: direct, deeply informative, video, asking counter questions, offering a quiz, further reading, etc.
+
+1. find the appropriate matching card(s) to the the Prejudice, the misconception, the bullshit if you like
+2. providing response in social media: information and education in distinct fashions: direct, deeply informative, video, asking counter questions, offering a quiz, further reading, etc.
 3. offering a fixed URL and shortened URL to be able to copy and paste to give access to the information
 
 ### What's the "game"
 No idea yet. It could go in different directions: 
+
 1. score points for the number of likes you get when you use one of the links to cards
 2. score points for the number of posts (mind you, it could encourage spam to "win" the game)
 3. score points for the number of cards you receive (however this is rather sarcastic)
