@@ -27,7 +27,10 @@ Of course we respect **criticasters** too, at the minimum for their contribution
 6. Robert Shiller
 7. Jamie Dimon
 
-They might never be able to change their minds, because of the extreme stands taken. Nevertheless we are thankful for their sacrifice of reputation (see how history proofs them right or wrong (https://www.bloomberg.com/features/bitcoin-bulls-bears/)[here]. With their unceasing list of recognisable statements, we can more efficiently help you and the rest of the world to make up your mind. We shouldn't feel too sorry for them, actually most of them have bags full of bitcoin, which they'll never admit because of their settled interests in old technologies and therefore in bashing bitcoin.
+They might never be able to change their minds, because of the extreme stands taken. Nevertheless we are thankful for their sacrifice of reputation (see how history proofs them right or wrong (https://www.bloomberg.com/features/bitcoin-bulls-bears/)[here]. 
+
+With their unceasing list of recognisable statements, we can more efficiently help you and the rest of the world to make up your mind. 
+We shouldn't feel too sorry for bitcoin criticasters either. Actually most of them have bags full of bitcoin, which they'll never admit because of their settled interests in old technologies and therefore in bashing bitcoin.
 
 ## Other sources
 For insiders the internal wiki that guides the work in progress: https://github.com/henkvancann/cardgame
