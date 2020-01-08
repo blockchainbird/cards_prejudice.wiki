@@ -12,10 +12,12 @@ The Card game acknowledges, and is acknowledged by, several respected criticaste
 
 * Bitcoin wiki
 * Eric Voskuil
-* Aaron van Wirdum
+* Aaron van Wierdum
+* Andreas Antonopoulos
 * Parker Lewis
 * and many others.
-We integrated their response articles, comments and text, their fundamental thesis and instruction videos in the card game.
+
+We integrated their contributions in the _More_-button of cards: response articles, comments and text, their fundamental thesis and instruction videos.
 
 Of course we respect **criticasters** too, at the minimum for their contribution to the list of Prejudices:
 
@@ -26,6 +28,8 @@ Of course we respect **criticasters** too, at the minimum for their contribution
 5. Jack Ma
 6. Robert Shiller
 7. Jamie Dimon
+
+and many others.
 
 They might never be able to change their minds, because of the extreme stands taken. Nevertheless we are thankful for their sacrifice of reputation (see how history proofs them right or wrong [here](https://www.bloomberg.com/features/bitcoin-bulls-bears/) ). 
 
