@@ -1,5 +1,35 @@
 Welcome to the cards_prejudice wiki!
-Open source, public, free, no hidden agendas, 
+
+Here the live version: https://blockchainbird.com/t/btc
+## What is it for?
+Education and self conviction.
+
+## Who owns this tool? 
+No one and everyone at the same time: Open source, public*, free, no hidden agendas...
+
+## Related to what?
+The Card game acknowledges, and is acknowledged by, several respected criticasters and respected **experts** in the bitcoin community and outside.
+
+* Bitcoin wiki
+* Eric Voskuil
+* Aaron van Wirdum
+* Parker Lewis
+* and many others.
+We integrated their response articles, comments and text, their fundamental thesis and instruction videos in the card game.
+
+Of course we respect **criticasters** too, at the minimum for their contribution to the list of Prejudices:
+
+1. Peter Schiff
+2. Nouriel Roubini
+3. Warren Buffet
+4. Charles Munger 
+5. Jack Ma
+6. Robert Shiller
+
+They might never be able to change their minds, because of the extreme stands taken. Nevertheless we are thankful for their sacrifice of reputation, so we can more efficiently help the rest of the world.  
+
+For insiders the internal wiki that guides the work in progress: https://github.com/henkvancann/cardgame
+'* The internal repo will be made public as soon as we are ready to launch the first version and stripped privacy sensitive project information from the repo.
 
 ## Why a card game
 Because we want to neutralise the misconceptions about bitcoin as smoothly as possible with the least effort needed by:
