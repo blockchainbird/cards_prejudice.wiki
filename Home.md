@@ -25,8 +25,9 @@ Of course we respect **criticasters** too, at the minimum for their contribution
 4. Charles Munger 
 5. Jack Ma
 6. Robert Shiller
+7. Jamie Dimon
 
-They might never be able to change their minds, because of the extreme stands taken. Nevertheless we are thankful for their sacrifice of reputation, so we can more efficiently help the rest of the world.  
+They might never be able to change their minds, because of the extreme stands taken. Nevertheless we are thankful for their sacrifice of reputation (see how history proofs them right or wrong [https://www.bloomberg.com/features/bitcoin-bulls-bears/](here). With their  we can more efficiently help the rest of the world.
 
 For insiders the internal wiki that guides the work in progress: https://github.com/henkvancann/cardgame
 '* The internal repo will be made public as soon as we are ready to launch the first version and stripped privacy sensitive project information from the repo.
