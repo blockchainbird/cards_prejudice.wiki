@@ -27,12 +27,13 @@ Of course we respect **criticasters** too, at the minimum for their contribution
 6. Robert Shiller
 7. Jamie Dimon
 
-They might never be able to change their minds, because of the extreme stands taken. Nevertheless we are thankful for their sacrifice of reputation (see how history proofs them right or wrong [https://www.bloomberg.com/features/bitcoin-bulls-bears/](here). With their  we can more efficiently help the rest of the world.
+They might never be able to change their minds, because of the extreme stands taken. Nevertheless we are thankful for their sacrifice of reputation (see how history proofs them right or wrong (https://www.bloomberg.com/features/bitcoin-bulls-bears/)[here]. With their recognisable statements we can more efficiently help the rest of the world. We shouldn't feel too sorry for them, actually most of them have bags full of bitcoin, which they'll never admit because of their settled interests in old technologies and therefore in bashing bitcoin.
 
+## Other sources
 For insiders the internal wiki that guides the work in progress: https://github.com/henkvancann/cardgame
 '* The internal repo will be made public as soon as we are ready to launch the first version and stripped privacy sensitive project information from the repo.
 
-## Why a card game
+# Why a card game
 Because we want to neutralise the misconceptions about bitcoin as smoothly as possible with the least effort needed by:
 
 1. find the appropriate matching card(s) to the the Prejudice, the misconception, the bullshit if you like
