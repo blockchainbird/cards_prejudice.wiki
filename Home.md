@@ -60,8 +60,15 @@ Feel free to come up with ideas for the game element in the tool.
 How to use the cards to counter Prejudice
 Go to https://blockchainbird.com/t/btc/, find the right card or (whole category of cards), copy URL, paste URL in tweet-response.
 
+# Frequently asked questions
+No FAQs yet
+
 ### Comments? 
 Go to our open Telegram group 'Bitcoin Prejudice'
+
+# Frequently submitted comments
+## Too easy shallow answers!
+OK, but who started this mess with easy shallow stands? 
 
 ### Category filter
 They are filterable per category on the overview page https://blockchainbird.com/t/btc/ 
