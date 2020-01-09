@@ -38,6 +38,7 @@ We shouldn't feel too sorry for bitcoin criticasters either. Actually most of th
 
 ## Other sources
 For insiders the internal wiki that guides the work in progress: https://github.com/henkvancann/cardgame
+
 '* The internal repo will be made public as soon as we are ready to launch the first version and stripped privacy sensitive project information from the repo.
 
 # Why a card game
