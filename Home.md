@@ -67,8 +67,8 @@ No FAQs yet
 Go to our open Telegram group 'Bitcoin Prejudice'
 
 # Frequently submitted comments
-## Too easy shallow answers!
-OK, but who started this mess with easy shallow stands? 
+## Cards contain too easy shallow answers!
+OK, but who started this mess with easy shallow stands? By the way feel free to improve the content in the open **Telegram group** 'Bitcoin Prejudice'.
 
 ### Category filter
 They are filterable per category on the overview page https://blockchainbird.com/t/btc/ 
