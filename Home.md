@@ -11,6 +11,7 @@ No one and everyone at the same time: Open source, public*, free, no hidden agen
 The Card game acknowledges, and is acknowledged by, several respected criticasters and respected **experts** in the bitcoin community and outside.
 
 * Bitcoin wiki
+* Elaine Ou
 * Eric Voskuil
 * Aaron van Wierdum
 * Andreas Antonopoulos
