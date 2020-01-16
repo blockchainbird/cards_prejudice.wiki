@@ -1,6 +1,6 @@
 Welcome to the cards_prejudice wiki!
 
-[](https://ibb.co/HtcM3tJ)
+![Opening screen Cardgame Prejudice BTC](https://i.ibb.co/CbjXDbr/Opening-screen-Cardgame-BTC.png)
 
 Here the live version: https://blockchainbird.com/t/btc
 ## What is it for?
