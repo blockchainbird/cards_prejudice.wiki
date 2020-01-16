@@ -1,5 +1,9 @@
 Welcome to the cards_prejudice wiki!
 
+We have two interacting topics: **Prejudice about bitcoin** and **Blockchain Bullshit** :)
+
+# Bitcoin Prejudice
+
 ![Opening screen Cardgame Prejudice BTC](https://i.ibb.co/CbjXDbr/Opening-screen-Cardgame-BTC.png)
 
 Here the live version: https://blockchainbird.com/t/btc
