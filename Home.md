@@ -1,14 +1,36 @@
 Welcome to the cards_prejudice wiki!
 
-We have two interacting topics: **Prejudice about bitcoin** and **Blockchain Bullshit** :)
+We have two interacting topics: **Prejudice about bitcoin** and **Blockchain Misconceptions** (or: blockchain bullshit) :)
 
 # Bitcoin Prejudice
-
 ![Opening screen Cardgame Prejudice BTC](https://i.ibb.co/CbjXDbr/Opening-screen-Cardgame-BTC.png)
 
-Here the live version: https://blockchainbird.com/t/btc
+# Blockchain Misconceptions
+![Opening screen Cardgame Prejudice BCB](https://i.ibb.co/1r4KZpM/Opening-screen-Cardgame-BCB.png)
+
+
+Here are the live versions:
+
+https://blockchainbird.com/t/btc
+
+https://blockchainbird.com/t/bcb
+
+## Functioning
+Both topics have distinctive colors in the tool and the content is focussed either on Bitcoin or on Blockchain. But the rest is the same.
+
 ## What is it for?
 Education and self conviction.
+
+## What can you do with the tool?
+A. You can easily '_copy_' the fixed URL's (permalinks) and use '_paste_' in the most common social media to give response to people with a comment.
+
+B. If you've received a Card, someone sent you a message....  Consider to read the card, and if you like Educate and Convince yourself of the content.
+
+## Why is there a visible reference to the Trivial Pursuit game?
+
+"Trivial Pursuit is a board game from Canada in which winning is determined by a player's ability to answer general knowledge and popular culture questions." https://en.wikipedia.org/wiki/Trivial_Pursuit
+
+You get the analogy? You can test and extend your fundamental bitcoin and / or blockchain knowledge
 
 ## Who owns this tool? 
 No one and everyone at the same time: Open source, public*, free, no hidden agendas...
