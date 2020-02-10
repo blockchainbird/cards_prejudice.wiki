@@ -124,7 +124,7 @@ The straight Twitter-like credits would be: <br/>
 
 So based on rules 4,5,6 above: <br/>
 @tw1ttWhaling13: 80 points in total times index 0,5 (rule 5) = 40 points + 0,5*15 points (rule 4) = 47,5 points.  <br/>
-@Sma11butF13rce:3+1+5 = 9 points*index 1 = 9 points + 1*15 points<br/> = 24 points.
+@Sma11butF13rce:3+1+5 = 9 points*index 1 = 9 points + 1 times 15 points = 24 points.
 
 #### Disclaimer enforcement of game rules
 The Card game 'high score' routine uses Google and Twitter to harvest and log the use of the cards (Google results) . We provide those results for those players who think they have been nicked by the high score.
