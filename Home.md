@@ -83,7 +83,7 @@ Periodically we count the number of likes, retweets and responses you get on the
 The current rules of the game are here:
 
 #### First and foremost: respect 
-It's a twitter - game. However Twitter is used with respect and all it's users will be handled with respect. In a tweet we might criticize what people think of what they do, **but we never flame people**. Hard on the content, soft towards the people. Always. 
+It's a twitter - game. However Twitter is used with respect and all it's users will be handled with respect. In a tweet we might criticize what people think of what they do, **but we never flame people**. Strict on the content, soft towards the people. Always. 
 Examples:
 > You are stupid -> No! "You say stupid things" -> OK
 > Incapable bag of shit you are -> No! "IMO You lack abilities" -> OK
