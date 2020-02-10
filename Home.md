@@ -44,6 +44,7 @@ The Card game acknowledges, and is acknowledged by, several respected criticaste
 * Aaron van Wierdum
 * Andreas Antonopoulos
 * Parker Lewis
+* Christopher Allan
 * and many others.
 
 We integrated their contributions in the _More_-button of cards: response articles, comments and text, their fundamental thesis and instruction videos.
