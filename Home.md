@@ -77,7 +77,8 @@ Mainly to use the network-effect. Our main goal is to neutralise the misconcepti
 3. offering a fixed URL and shortened URL to be able to copy and paste to give access to the information
 
 ### What's the "game"
-Periodically we count the number of likes, retweets and responses you get on the use of a card link. You score points relatively to the number of followers you have. Weekly we create a high score list that grants the player eternal fame. 
+Periodically we count the number of likes, retweets and responses you get on the use of a card link. You score points relatively to the number of followers you have. Weekly we create **a high score list** that grants the players eternal fame. 
+![Grand score list all times](https://i.ibb.co/VC59Jwb/grand-champion.jpg)
 
 ### Game rules
 The current rules of the game are here:
