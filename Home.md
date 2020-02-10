@@ -125,17 +125,9 @@ So based on rules 4,5,6 above: <br/>
 @tw1ttWhaling13: 80 points in total times index 0,5 (rule 5) = 40 points + 0,5*15 points (rule 4) = 47,5 points.  <br/>
 @Sma11butF13rce:3+1+5 = 9 points*index 1 = 9 points + 1*15 points<br/> = 24 points.
 
-
-
 #### Disclaimer enforcement of game rules
-
-[17:53, 10/02/2020] Henk van Cann: vinden we weinig, hebben we pech, maar dan doen we het er gewoon mee. We slaan de harvest-log op (Google results) en providen een link daarnaar toe, voor degene die vindt dat ie is misdeeld die week
-[17:55, 10/02/2020] Kor Dwarshuis: dan is het volgens mij te doen want iedereen kan een search doen via tweetdeck
-[17:56, 10/02/2020] Henk van Cann: desondanks weet je niet zeker of tweetdeck alle tweet-twitterid combis wel vindt van die week
-[17:56, 10/02/2020] Kor Dwarshuis: ik zat algemener te denken, maar twitter ja is makkelijker
-[17:56, 10/02/2020] Henk van Cann: luxe probleem
-[17:57, 10/02/2020] Kor Dwarshuis: ja want twitter hooudt zich het recht voor om niet alles weer te geven
-[17:57, 10/02/2020] Henk van Cann: daarom bewaren wij onze zoekresultaten en publiceren die met de ranking samen
+The Card game 'high score' routine uses Google and Twitter to harvest and log the use of the cards (Google results) . We provide those results for those players who think they have been nicked by the high score.
+We don't know for sure if Google and Twitter hand over the right results. Anyway we base our scoring on the results and provide a log file per week.
 
 #### Periodical report
 Consisting of: 
