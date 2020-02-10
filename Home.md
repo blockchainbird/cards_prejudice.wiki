@@ -84,13 +84,19 @@ The current rules of the game are here:
 
 #### First and foremost: respect 
 It's a twitter - game. However Twitter is used with respect and all it's users will be handled with respect. In a tweet we might criticize what people think of what they do, **but we never flame people**. Hard on the content, soft towards the people. Always. 
-Example: > You are stupid -> No! 
+Examples:
+> You are stupid -> No! "You say stupid things" -> OK
+> Incapable bag of shit you are -> No! "IMO You lack abilities" -> OK
+
 First offence means we exclude you from the ranking for a week, second offence is out for half a year, third offence we will permanently block the twitter-id involved.
 
-2. Periodically we harvest the public data, we count the points een report uitdraaien?
-[17:35, 10/02/2020] Kor Dwarshuis: ja maar hoe weet je wie iemand is. Enige manier om een terugkerende bezoeker te herkennen is door als ie ingelogd is.
-[17:35, 10/02/2020] Kor Dwarshuis: Er is een andere manier, die wordt gebruikt door advertisers: fingerprinting
-[17:35, 10/02/2020] Henk van Cann: routine: zoek alle kaarten van deze week, zoek alle posters, zoek alle likes, retweets en responses op deze poster
+#### Harvest use of cards
+Cards have a unique fix url. Periodically we harvest the public data about the use of the url in twitter, we count the points and print a report.
+
+#### Awarding cards and points
+The routine of our game is: 
+1. search all cards in a fixed timeframe (e.g. a week), 
+2. identify all posting twitter-ids, search alle likes, retweets en responses op deze poster
 [17:36, 10/02/2020] Kor Dwarshuis: je kan iemand herkennen (fingerprinting) aan unieke combinatie van allerlei dingen, OS, browser, venstergrootte, browservenstergrootte, geinstalleerde plugins,
 [17:36, 10/02/2020] Kor Dwarshuis: waar jij op doelt is iemand herkennen aan zijn twitteraccount als ie een tweet plaatst
 [17:36, 10/02/2020] Henk van Cann: alleen degene die kaarten daadwerkelijk gebruikt in twitter in een tweet
