@@ -92,7 +92,7 @@ It's a twitter - game. However Twitter is used with respect and all it's users w
 First offence means we exclude you from the ranking for a week, second offence is out for half a year, third offence we will permanently block the twitter-id involved.
 
 #### Harvest use of cards
-Cards have a unique fix url. Periodically we harvest the public data about the use of the url in twitter, we count the points and print a report.
+Cards have a unique fixed url. Periodically we harvest the public data about the use of the url in twitter, we count the points and print a report.
 
 #### Awarding cards and points
 The routine of our game is: 
