@@ -71,7 +71,7 @@ For insiders the internal wiki that guides the work in progress: https://github.
 '* The internal repo will be made public as soon as we are ready to launch the first version and stripped privacy sensitive project information from the repo.
 
 # Why a card game
-Because we want to neutralise the misconceptions about bitcoin as smoothly as possible with the least effort needed by:
+Mainly to use the network-effect. Many eyes make bullshit fertile ground for correction. Because we want to neutralise the misconceptions about bitcoin as smoothly as possible with the least effort needed by:
 
 1. find the appropriate matching card(s) to the the Prejudice, the misconception, the bullshit if you like
 2. providing response in social media: information and education in distinct fashions: direct, deeply informative, video, asking counter questions, offering a quiz, further reading, etc.
