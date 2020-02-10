@@ -115,10 +115,17 @@ The weekly harvest routine found:
 The straight Twitter-like credits would be: <br/>
 @tw1ttWhaling13: 5+10+50 = 65 plus this weeks points from last week's tweet: 10+5 = 15. 80 points in total.<br/>
 @Sma11butF13rce:3+1+5 = 9 points<br/>
+
+> This is not much a game, is it. We need more acknowledgement for @Sma11butF13rce...
+
 **The Card game credits will be:** <br/>
 @tw1ttWhaling13 is a whale in categorie 3 twitter-followers: the index number is 0,5, @Sma11butF13rce: the index number is 1.
-@tw1ttWhaling13: 5+10+50 = 65 plus half of this weeks points from last week's tweet: 10+5 = 15. 80 points in total.<br/>
-@Sma11butF13rce:3+1+5 = 9 points<br/>
+
+So based on rules 4,5,6 above: <br/>
+@tw1ttWhaling13: 80 points in total times index 0,5 (rule 5) = 40 points + 0,5*15 points (rule 4) = 47,5 points.  <br/>
+@Sma11butF13rce:3+1+5 = 9 points*index 1 = 9 points + 1*15 points<br/> = 24 points.
+
+
 
 #### Disclaimer enforcement of game rules
 
