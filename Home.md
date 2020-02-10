@@ -96,57 +96,27 @@ Cards have a unique fix url. Periodically we harvest the public data about the u
 #### Awarding cards and points
 The routine of our game is: 
 1. search all cards in a fixed timeframe (e.g. a week), 
-2. identify all posting twitter-ids, search alle likes, retweets en responses op deze poster
-[17:36, 10/02/2020] Kor Dwarshuis: je kan iemand herkennen (fingerprinting) aan unieke combinatie van allerlei dingen, OS, browser, venstergrootte, browservenstergrootte, geinstalleerde plugins,
-[17:36, 10/02/2020] Kor Dwarshuis: waar jij op doelt is iemand herkennen aan zijn twitteraccount als ie een tweet plaatst
-[17:36, 10/02/2020] Henk van Cann: alleen degene die kaarten daadwerkelijk gebruikt in twitter in een tweet
-[17:36, 10/02/2020] Henk van Cann: juist
-[17:37, 10/02/2020] Henk van Cann: meer niet, is al lastig zat
-[17:37, 10/02/2020] Kor Dwarshuis: yep
-[17:37, 10/02/2020] Henk van Cann: ik zal een ontwerp maken, dan kun je er op reageren of het maakbaar is
-[17:38, 10/02/2020] Kor Dwarshuis: ik zit te data harvesten op string “blockchainbird.com/t/btc/” maar levert niks op
-[17:38, 10/02/2020] Kor Dwarshuis: via tweetdeck
-[17:39, 10/02/2020] Kor Dwarshuis: de laatste is https://twitter.com/henkvancann/status/1225571443112579075 dat ben jij dus. Schiet niet op
-[17:39, 10/02/2020] Henk van Cann: kunnen we niks meegeven dat altijd uniek herkenbaar is?
-[17:39, 10/02/2020] Kor Dwarshuis: heeft geen zin als het een tweet is, want dan weet je toch al wie het is
-[17:40, 10/02/2020] Kor Dwarshuis: maar in het algemeen zou dat misschien kunnen, dan zou je daar op kunnen googlen. Wordt de URL nog langer, dat wel
-[17:41, 10/02/2020] Kor Dwarshuis: alleen hoe geef je iemand dezelfde url. Je kan een identifier op slaan in LocalStorage, maar als die persoon dan van zijn laptop naar zijn foon gaat dan hang je al, dan wordt dat weer een andere identifier
-[17:41, 10/02/2020] Henk van Cann: Dat herkennen van mensen vind ik onprettig.
-[17:41, 10/02/2020] Kor Dwarshuis: en als nu al niemand het gebruikt, laat staan dat ze een inlog gaan aanmaken
-[17:42, 10/02/2020] Kor Dwarshuis: ja je moet ook weer voorzichtig zijn en een melding doen waarschijnlijk
-[17:42, 10/02/2020] Henk van Cann: Het is nog lang niet gaan vliegen, maar zie dit soort responses :
-[17:43, 10/02/2020] Kor Dwarshuis: die zag ik!
-[17:44, 10/02/2020] Henk van Cann: Wat ik bedoel is, iets meegeven in de url / tekst van de tweet dat het vinden van individuele kaarten door ons met het doel 'tellen van punten' makkelijk maakt
-[17:45, 10/02/2020] Henk van Cann: https://www.dropbox.com/s/bqvvae26kcocdto/Screenshot%202020-02-10%2017.44.56.png?dl=0 dit staat er nu
-[17:45, 10/02/2020] Henk van Cann: waarom geen id erachter in dezelfde tekst als de achtergrond? en daarop zoeken?
-[17:46, 10/02/2020] Henk van Cann: tekst -> kleur
-[17:47, 10/02/2020] Kor Dwarshuis: dus een bepaalde unieke string die overal terugkomt.
-[17:47, 10/02/2020] Henk van Cann: per kaart
-[17:47, 10/02/2020] Kor Dwarshuis: bedoel je tekst zelfde kleur als achtergrond zodat onzichtbaar?
-[17:48, 10/02/2020] Henk van Cann: samen met de twitterhandle heb je "het gebruik" te pakken en kun je gaan tellen
-[17:48, 10/02/2020] Henk van Cann: "tellen" doe ik een mooi voorstel voor, afhankelijk van welke gegevens we kunnen bemachtigen
-[17:49, 10/02/2020] Henk van Cann: ja
-[17:50, 10/02/2020] Henk van Cann: een retweet van een eerder uitgedeelde kaart, moet ook meetellen bij de zowel de initiele plaatser als ook (een beetje) bij de retweeter
-[17:50, 10/02/2020] Kor Dwarshuis: 1: google wordt daar ontzettend kwaad van, dit was vroeger een veelgebruikte truuk, voorzichtig mee zijn
-2: dat zou dan in de HTML van de card staan, schiet je dacht ik niks mee op, enige wat je vindt is die card, maar dat zijn we zelf als het ware (gesteld dat ik je goed snap)
-[17:51, 10/02/2020] Henk van Cann: dan laten we het gewoon bij wat we vinden op de unieke fixed url per kaart?
+2. identify all posting twitter-ids, 
+3. search alle likes, retweets en responses per twitter-id
+4. 
+
+een retweet van een eerder uitgedeelde kaart, moet ook meetellen bij de zowel de initiele plaatser als ook (een beetje) bij de retweeter
+
+#### Disclaimer enforcement of game rules
+
 [17:53, 10/02/2020] Henk van Cann: vinden we weinig, hebben we pech, maar dan doen we het er gewoon mee. We slaan de harvest-log op (Google results) en providen een link daarnaar toe, voor degene die vindt dat ie is misdeeld die week
-[17:53, 10/02/2020] Henk van Cann: die kan dan kijken wat wij hebben gevonden en waarop we de telling hebben gebaseerd. De spelregels zet ik op github publiek
-[17:55, 10/02/2020] Kor Dwarshuis: als we het tot twitter beperken, dan is het 'keihard' wie wat gepost heeft
-[17:55, 10/02/2020] Kor Dwarshuis: omdat je post vanuit je twitter id
-[17:55, 10/02/2020] Henk van Cann: we beperken het tot twitter
 [17:55, 10/02/2020] Kor Dwarshuis: dan is het volgens mij te doen want iedereen kan een search doen via tweetdeck
-[17:55, 10/02/2020] Henk van Cann: daar ging ik al steeds van uit
-[17:56, 10/02/2020] Kor Dwarshuis: alleen als het populair wordt met honderden tweets wordt het lastig
 [17:56, 10/02/2020] Henk van Cann: desondanks weet je niet zeker of tweetdeck alle tweet-twitterid combis wel vindt van die week
 [17:56, 10/02/2020] Kor Dwarshuis: ik zat algemener te denken, maar twitter ja is makkelijker
 [17:56, 10/02/2020] Henk van Cann: luxe probleem
 [17:57, 10/02/2020] Kor Dwarshuis: ja want twitter hooudt zich het recht voor om niet alles weer te geven
 [17:57, 10/02/2020] Henk van Cann: daarom bewaren wij onze zoekresultaten en publiceren die met de ranking samen
-[17:57, 10/02/2020] Kor Dwarshuis: ja
-[17:57, 10/02/2020] Kor Dwarshuis: en google search
-[17:58, 10/02/2020] Henk van Cann: let's go, ik schrijf het ontwerp en jij kunt al wat kloten met wat eerste zoekroutines?
 
+#### Periodical report
+Consisting of: 
+1. High score and eternal fame for certain twitter-ids
+2. Verifiable proofs of rule execution by the routine described above.
+3. Tweets about the score
 
 ### Card game goes forward?
 This has certainly not fully materialized yet. The game could be enhanced in different directions: 
