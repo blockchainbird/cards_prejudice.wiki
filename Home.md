@@ -118,7 +118,7 @@ The straight Twitter-like credits would be: <br/>
 @tw1ttWhaling13: 5+10+50 = 65 plus this weeks points from last week's tweet: 10+5 = 15. 80 points in total.<br/>
 @Sma11butF13rce:3+1+5 = 9 points<br/>
 
-> This is not much a game, is it. We need more acknowledgement for @Sma11butF13rce...
+> This is not much of a game, is it. We need more acknowledgement for @Sma11butF13rce...
 
 **The Card game credits will be:** <br/>
 @tw1ttWhaling13 is a whale in categorie 3 twitter-followers: the index number is 0,5, @Sma11butF13rce: the index number is 1.
