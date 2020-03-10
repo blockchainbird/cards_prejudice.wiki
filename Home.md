@@ -5,7 +5,7 @@ We have two interacting topics: **Prejudice about bitcoin** and **Blockchain Mis
 # Bitcoin Prejudice
 ![Opening screen Cardgame Prejudice BTC](https://i.ibb.co/CbjXDbr/Opening-screen-Cardgame-BTC.png)
 
-# Blockchain Misconceptions
+# Blockchain `Misconceptions`
 ![Opening screen Cardgame Prejudice BCB](https://i.ibb.co/1r4KZpM/Opening-screen-Cardgame-BCB.png)
 
 
